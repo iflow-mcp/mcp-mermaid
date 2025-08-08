@@ -1,5 +1,5 @@
 {
-  "name": "mcp-mermaid",
+  "name": "@iflow-mcp/mcp-mermaid",
   "description": "❤️ Generate mermaid diagram and chart with AI MCP dynamically.",
   "version": "0.1.3",
   "main": "build/index.js",
